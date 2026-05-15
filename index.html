@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mundial 2026 - Fixture y Tabla en Vivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="worldcup-header">
+        <div class="trophy-container">
+            <img src="/img/logo.jpg" alt="Trofeo Mundial" class="trophy">
+        </div>
+    </header>
+
+
+
+    <h1>Mundial 2026 - Fixture y Tabla en Vivo</h1>
+
+    <div class="filter-box">
+        <label for="groupFilter">Filtrar por grupo:</label>
+        <select id="groupFilter"></select>
+    </div>
+
+    <div class="layout">
+
+        <section class="panel">
+            <h2>Fixture - Fase de Grupos</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Grupo</th>
+                        <th>Local</th>
+                        <th>Goles L</th>
+                        <th>Goles V</th>
+                        <th>Visita</th>
+                    </tr>
+                </thead>
+                <tbody id="fixture-body"></tbody>
+            </table>
+        </section>
+
+        <section class="panel">
+            <h2>Tablas de posiciones</h2>
+            <div id="groups-container"></div>
+        </section>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
